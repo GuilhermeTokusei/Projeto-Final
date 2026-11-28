@@ -52,8 +52,11 @@
         .carrosel{
             display: flex;
             flex-direction: row;
-            justify-content: center;
-            gap: 40px;
+            justify-content: space-around;
+            align-items: flex-start;
+            gap: 20px;
+            width: 100%;
+            padding: 0 20px;
         }
         .carrosel2{
             display: flex;
@@ -67,19 +70,16 @@
         .card{
             display: flex;
             flex-direction: column;
-            justify-content: space-around;
-            align-items: center;
-            border: white;
+            align-items: flex-start;
             gap: 10px;
+            width: 18%;
         }
         
-        .bloco{
+       .bloco{
+            width: 100%;
             height: 150px;
-            width: 150px;
             border-radius: 10px;
             border: solid white 1px;
-            
-     
         }
         .bloco2{
             height: 120px;
@@ -91,6 +91,12 @@
         }
         .p-card{
             font-weight: 600;
+        }
+       .descricao{
+            font-size: 10px;
+            line-height: 1.3;
+            margin: 0;
+            width: 100%;
         }
         .azul{
             background-color: blue;
@@ -108,6 +114,9 @@
             font-size: 22px;
             cursor: pointer;
             margin-right: 20px;
+        }
+        h1{
+            color: #00A8E0;;
         }
     </STYle>
 </head>
@@ -134,22 +143,42 @@
             <div class="card">
                     <div class="bloco azul"></div>
                     <p class="p-card">Jason</p>
+                    <p class="descricao">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Praesentium aperiam neque necessitatibus dolor, soluta laborum, corrupti rem quo odio fugiat iure aliquid libero ad. Veniam aspernatur architecto odio eos quibusdam!
+                    </p>
                 </div>
                 <div class="card">
                     <div class="bloco azul"></div>
                     <p class="p-card">Sr. and Sra.</p>
+                    <p class="descricao">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa quo inventore iusto. Natus impedit sapiente molestias consectetur quaerat suscipit placeat accusamus adipisci, aspernatur veniam, quas saepe eaque velit omnis cum!
+                    </p>
                 </div>
                 <div class="card">
                     <div class="bloco azul"></div>
                     <p class="p-card">Jumanji</p>
+                    <p class="descricao">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim voluptates nihil autem veniam consequatur ex, dolor officia minus obcaecati debitis cupiditate quasi, quia quis voluptas? Aspernatur ea enim reiciendis soluta?
+                    </p>
                 </div>
                 <div class="card">
                     <div class="bloco azul"></div>
                     <p class="p-card">Street</p>
+                    <p class="descricao">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore unde totam iusto quibusdam velit id magnam molestiae modi? Sit pariatur officia repellat quibusdam placeat. Quos recusandae possimus fugit quisquam nihil.
+                    </p>
                 </div>                
                 <div class="card">
                     <div class="bloco azul"></div>
                     <p class="p-card">Trezentos</p>
+                    <p class="descricao">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt ut labore et dolore. Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat molestiae suscipit, sint ducimus consequuntur dignissimos nulla! Natus maiores fugiat obcaecati at voluptatibus quia, quam velit, officiis asperiores eligendi dolores nihil!
+                    </p>
                 </div>               
         </section>
         <div class="temas">
@@ -170,7 +199,7 @@
             <div class="bloco2 azul"></div>          
             <div class="bloco2 azul"></div>          
             <div class="bloco2 azul"></div>          
-            <div class="bloco2 azul"></div>          
+                      
         </div>
    </footer>
 </body>
