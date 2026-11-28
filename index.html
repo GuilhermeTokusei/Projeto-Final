@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOREMIPSUM</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <STYle>
+        
+        body{
+            margin: 0px;
+            background-color: black;
+            color: white;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            gap: 60px;
+            background-color: #303030 ;
+            box-sizing: border-box;
+            height: 10vh;
+
+        }
+        main{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 300px;
+            margin-top: 70px;
+            height: 60vh;
+        }
+        footer{
+            display: flex;
+            height: 20vh;
+            align-items: center;
+            justify-content: space-around;
+            
+        }
+        .cabeca{
+            gap: 10px;
+            display: flex;
+            justify-content: left;
+            
+        }
+        .cabeca2{
+            gap: 30px;
+            display: flex;
+            align-items: end;
+            
+        }
+        .carrosel{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            gap: 40px;
+        }
+        .carrosel2{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 40px;
+            background-color: #303030 ;
+            box-sizing: border-box;
+            
+        }
+        .card{
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: center;
+            border: white;
+            gap: 10px;
+        }
+        
+        .bloco{
+            height: 150px;
+            width: 150px;
+            border-radius: 10px;
+            border: solid white 1px;
+            
+     
+        }
+        .bloco2{
+            height: 120px;
+            width: 200px;
+            border-radius: 10px;
+            border: solid white 1px;
+            
+     
+        }
+        .p-card{
+            font-weight: 600;
+        }
+        .azul{
+            background-color: blue;
+        }
+        .temas{
+            display: flex;
+            gap: 30px;
+            font-weight: 600;
+            
+        }
+        .icones {
+            display: flex;
+            gap: 25px;
+            align-items: center;
+            font-size: 22px;
+            cursor: pointer;
+            margin-right: 20px;
+        }
+    </STYle>
+</head>
+<body>
+   <header>
+        <div class="cabeca">
+            <h1>Prime Video</h1>
+        </div>
+        <div class="cabeca2">
+            <h3>Terror</h3>
+            <h3>Acao</h3>
+            <h3>Aventura</h3>
+            <h3>Danca</h3>
+            <h3>Guerra</h3>
+        </div>
+        <div class="icones">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bell"></i>
+            <i class="fa-solid fa-user"></i>
+        </div>
+   </header> 
+   <main>
+        <section class="carrosel">
+            <div class="card">
+                    <div class="bloco azul"></div>
+                    <p class="p-card">Jason</p>
+                </div>
+                <div class="card">
+                    <div class="bloco azul"></div>
+                    <p class="p-card">Sr. and Sra.</p>
+                </div>
+                <div class="card">
+                    <div class="bloco azul"></div>
+                    <p class="p-card">Jumanji</p>
+                </div>
+                <div class="card">
+                    <div class="bloco azul"></div>
+                    <p class="p-card">Street</p>
+                </div>                
+                <div class="card">
+                    <div class="bloco azul"></div>
+                    <p class="p-card">Trezentos</p>
+                </div>               
+        </section>
+        <div class="temas">
+            <p>Terror</p>
+            <p>Acao</p>
+            <p>Aventura</p>
+            <p>Danca</p>
+            <p>Guerra</p>
+        </div>
+   </main>
+   <footer>
+        <div class="carrosel2">
+            <div class="bloco2 azul"></div>
+            <div class="bloco2 azul"></div>
+            <div class="bloco2 azul"></div>
+            <div class="bloco2 azul"></div>
+            <div class="bloco2 azul"></div>
+            <div class="bloco2 azul"></div>          
+            <div class="bloco2 azul"></div>          
+            <div class="bloco2 azul"></div>          
+            <div class="bloco2 azul"></div>          
+        </div>
+   </footer>
+</body>
+</html>
